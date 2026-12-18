@@ -483,7 +483,7 @@ Weight and normal force on a book are NOT a third-law pair — both act on the b
 > **例 3（连接体 / Atwood）**：质量 $m_1=3$ kg 放在光滑水平桌面上，用绳绕过桌边滑轮挂着 $m_2=2$ kg。
 > $m_1$：$T=m_1a$。$m_2$：$m_2g-T=m_2a$。
 > 相加：$m_2g=(m_1+m_2)a\Rightarrow a=\frac{2\times9.8}{5}=3.92$ m/s²，$T=3\times3.92=11.8$ N。
-> 注意 $T<m_2g$——如果 $T=m_2g$，$m_2$ 就不会加速下落。
+> 注意 $T\lt m_2g$——如果 $T=m_2g$，$m_2$ 就不会加速下落。
 
 ### 6. 平衡 Equilibrium
 
@@ -541,7 +541,7 @@ $\vec a=0$ 时 $\sum\vec F=0$（静止或匀速）。悬挂物体问题：把每
 + $mg\cos\theta$
 - $mg\sin\theta$
 - $mg\tan\theta$
-= 垂直斜面方向平衡：$N=mg\cos\theta<mg$。
+= 垂直斜面方向平衡：$N=mg\cos\theta\lt mg$。
 ? 光滑桌面上 4 kg 物块被绳连接悬挂的 1 kg 物块（$g=10$），加速度
 - $10$ m/s²
 + $2$ m/s²

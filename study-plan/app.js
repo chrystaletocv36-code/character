@@ -65,7 +65,7 @@ function md(t){
  }).join('');
 }
 function list(t){return'<ul>'+(t||'').split('\n').filter(l=>l.trim()).map(l=>'<li>'+inl(l.replace(/^-\s*/,''))+'</li>').join('')+'</ul>'}
-function res(t){return'<ul>'+(t||'').split('\n').filter(l=>l.trim()).map(l=>{const[n,url]=l.replace(/^-\s*/,'').split(' | ');return'<li>'+(url?'<a href="'+url.trim()+'" target="_blank" rel="noopener">'+inl(n)+'</a>':inl(n))+'</li>'}).join('')+'</ul>'}
+function res(t){return'<ul>'+(t||'').split('\n').filter(l=>l.trim()).map(l=>{const[n,url]=l.replace(/^-\s*/,'').split(/\s*\|\s*(?=https?:)/);return'<li>'+(url?'<a href="'+url.trim()+'" target="_blank" rel="noopener">'+inl(n)+'</a>':inl(n))+'</li>'}).join('')+'</ul>'}
 
 /* ---------- state ---------- */
 let S={start:'',u:{},wrong:{},fin:{}};

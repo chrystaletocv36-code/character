@@ -1,0 +1,13 @@
+数学 B 与物理 1A 学习计划 · 离线国内版
+
+1. 解压整个文件夹（不要只拿出 index.html，其他文件都要在同一个文件夹里）。
+2. 用 Chrome、Edge 或 Safari 双击打开 index.html。
+3. 不需要网络、不需要 VPN、不需要登录 Claude。公式显示组件已经打包在 katex 文件夹里。
+4. 学习进度保存在这台电脑的这个浏览器里：
+   - 换电脑、换浏览器、清除浏览器数据都会丢失进度；
+   - 不要用无痕 / 隐私模式打开；
+   - 也不要移动或重命名这个文件夹，否则浏览器可能把它当成新页面，进度不见。
+5. 单元里的“网上资源”需要联网；标着“需要 VPN”的在国内通常打不开，请用下面的 B 站 / 中国大学MOOC 链接。
+
+Offline edition: unzip the whole folder and open index.html in Chrome, Edge or Safari.
+No internet, VPN or Claude login is needed. Progress is stored in this browser on this computer only.
