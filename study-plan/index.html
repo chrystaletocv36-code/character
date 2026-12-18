@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数学B与物理1A学习计划</title>
+<meta name="claude:search" content="A bilingual Chinese and English self-study plan for a fundamentals of mathematics course and a first-year physics course, running 20 weeks from zero. Each unit has explanations, how-to-master steps, free online resources and a self-marking quiz that adapts the plan and opens deeper teaching. Includes spaced review reminders, a mistake notebook and mock final exams.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf3);--mute:light-dark(#5d5a58,#a3a2b5);--line:light-dark(#e2e0dd,#262838);--soft:light-dark(#f4f4f7,#161828);--m:light-dark(#1d2bd8,#8f99ff);--p:light-dark(#c2410c,#ff9a62);--ok:light-dark(#0f7a3d,#5ed68f);--warn:light-dark(#a15c00,#f5b94a);--bad:light-dark(#b42318,#ff7a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 Inter,"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,"Noto Sans SC",Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px);margin-top:.2em}h3{font-size:22px;margin-top:1.6em}
+h4{font-size:17px;margin:1.6em 0 .3em}
+a{color:var(--m)}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.read{max-width:760px}
+header.band{background:var(--m);color:#fff;padding-bottom:28px}
+header .sub{font-size:17px;opacity:.92;max-width:62ch;margin:0 0 18px}
+header .codes{font-size:14px;opacity:.85;margin-bottom:10px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;padding:8px max(5vw,16px);max-width:1240px;margin:auto}
+nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 14px;border-radius:8px;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a.on{background:var(--soft);color:var(--m);font-weight:600}
+pre,.scroll{overflow-x:auto}
+.road{background:rgba(255,255,255,.08);border-radius:12px;padding:14px;margin-top:8px}
+.rrow{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px;align-items:center;margin:6px 0;font-size:13px}
+.rtrack{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px}
+.cell{height:30px;border-radius:4px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:11px;color:#fff;text-decoration:none;overflow:hidden;white-space:nowrap}
+.cell.f{background:#ffffff40}.cell.m{background:#ffffffd0;color:#1d2bd8;font-weight:600}.cell.p{background:#ff9a62;color:#3a1200;font-weight:600}.cell.b{background:#ffffff26}.cell.x{background:#ffe08a;color:#3a2a00;font-weight:600}
+.cell.s-ok{outline:3px solid #5ed68f;outline-offset:-3px}.cell.s-mid{outline:3px solid #ffd166;outline-offset:-3px}.cell.s-bad{outline:3px solid #ff5d5d;outline-offset:-3px}
+.cell.now{box-shadow:0 0 0 2px #fff}
+.wk{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;font-size:11px;opacity:.8;text-align:center}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin-top:10px;opacity:.95}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:var(--bg)}
+.card h3{margin-top:0;font-size:20px}
+.big{font-family:Spectral,serif;font-size:44px;line-height:1;font-weight:600}
+.k{color:var(--mute);font-size:14px}
+.m-c{color:var(--m)}.p-c{color:var(--p)}
+.en{color:var(--mute);font-size:15.5px;border-left:2px solid var(--line);padding-left:12px}
+.ex{background:var(--soft);border-radius:10px;padding:14px 16px;margin:14px 0;overflow-x:auto}
+p,li,.qt,.q label span{overflow-wrap:break-word}
+.ex b:first-child{display:block;margin-bottom:4px}
+.tip{border:1px solid var(--warn);border-radius:10px;padding:12px 16px;margin:14px 0}
+ul{padding-left:1.3em}li{margin:.25em 0}
+.unit-head{padding-bottom:4px}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:99px;background:var(--soft);margin:0 6px 6px 0}
+.tag.m{color:var(--m)}.tag.p{color:var(--p)}
+.sec{margin-top:34px}
+.sec>h3{border-top:1px solid var(--line);padding-top:22px}
+.q{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+.q .qt{font-weight:500;margin-bottom:8px}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--soft)}
+.q input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--m)}
+.q.right{border-color:var(--ok)}.q.wrong{border-color:var(--bad)}
+.q .fb{display:none;margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--soft);font-size:15.5px}
+.q.done .fb{display:block}
+.q label.c{background:color-mix(in srgb,var(--ok) 14%,transparent)}
+.q label.w{background:color-mix(in srgb,var(--bad) 14%,transparent)}
+button,.btn{font:inherit;font-weight:600;min-height:44px;padding:10px 20px;border-radius:10px;border:0;background:var(--m);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button.ghost,.btn.ghost{background:transparent;color:var(--m);border:1px solid var(--m)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+.result{border-radius:12px;padding:18px 20px;margin:18px 0;border:2px solid}
+.result.ok{border-color:var(--ok)}.result.mid{border-color:var(--warn)}.result.bad{border-color:var(--bad)}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:500;min-height:30px}
+.deep{border:2px dashed var(--line);border-radius:12px;padding:6px 18px 16px;margin-top:20px}
+.list a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 10px;padding:12px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.list a:hover{background:var(--soft)}
+.badge{font-size:13px;padding:2px 9px;border-radius:99px;white-space:nowrap;align-self:center}
+.badge.ok{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.badge.mid{background:color-mix(in srgb,var(--warn) 20%,transparent);color:var(--warn)}
+.badge.bad{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+.badge.no{background:var(--soft);color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{font-weight:600}
+input[type=date],select{font:inherit;font-size:16px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.bar{height:10px;background:var(--soft);border-radius:99px;overflow:hidden}
+.bar>span{display:block;height:100%;background:var(--m)}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:600px){.rrow{grid-template-columns:1fr}.cell{font-size:0}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="codes">MTHS1312 Fundamentals of Mathematics B · PHSC1321 Physics 1A · 12 UoC</div>
+  <h1>20 周从零学会数学 B 与物理 1A</h1>
+  <p class="sub">A 20-week, zero-to-pass plan. 每个单元：为什么学 → 讲解 → 怎么掌握 → 自测 → 按分数自动调整计划。</p>
+  <div class="road" id="road" aria-label="20 周路线图 / 20-week roadmap"></div>
+ </div>
+</header>
+<nav><div class="scroll" id="nav">
+ <a href="#overview">总览 Today</a><a href="#method">学习方法 Method</a><a href="#plan">20 周计划 Plan</a><a href="#math">数学 Math</a><a href="#physics">物理 Physics</a><a href="#mistakes">错题本 Mistakes</a><a href="#final-math">数学期末模拟</a><a href="#final-phys">物理期末模拟</a>
+</div></nav>
+<main class="band"><div class="wrap" id="view"><p>正在加载内容… Loading…</p></div></main>
+<footer class="band"><div class="wrap">进度只保存在这个浏览器里（换设备不会同步）。Progress is saved in this browser only. 课程大纲以学校官方 course outline 为准；本计划按同类大学课程的常见内容编写。</div></footer>
+<script src="data-found.js"></script>
+<script src="data-math.js"></script>
+<script src="data-math2.js"></script>
+<script src="data-phys.js"></script>
+<script src="data-phys2.js"></script>
+<script src="data-final.js"></script>
+<script src="app.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js" onload="window.mathReady&&window.mathReady()"></script>
+</body>
+</html>
